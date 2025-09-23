@@ -48,7 +48,7 @@ estoque = [
 
 lista_tecnicos = [
     Tecnico("Eu", "Hardware/Software"),
-    Tecnico("Marido", "Hardware/Software"),
+    Tecnico("Henrique", "Hardware/Software"),
     Tecnico("João", "Hardware"),
     Tecnico("Maria", "Software"),
 ]
@@ -306,3 +306,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
