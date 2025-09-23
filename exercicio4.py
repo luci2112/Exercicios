@@ -15,7 +15,6 @@ class Publicacao:
     momento: datetime.datetime
     qtd_curtidas: int = 0
 
-# Armazenamento global para usuários e publicações
 banco_usuarios = []
 banco_publicacoes = []
 esta_autenticado = False
@@ -104,3 +103,4 @@ def exibir_menu_principal():
 
 if __name__ == "__main__":
     exibir_menu_principal()
+
